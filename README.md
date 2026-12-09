@@ -14,6 +14,22 @@ I'm a Computer Science undergraduate and a software developer passionate about b
 
 ---
 
+## ⚡ Meet Me in Your Terminal
+
+Want to know more about me? Skip the usual introduction and meet me through your terminal!
+
+```bash
+npx hey-paritosh
+```
+
+No installation required. Just run the command and explore my developer introduction directly from your terminal.
+
+[![npm version](https://img.shields.io/npm/v/hey-paritosh?color=cb3837&label=npm)](https://www.npmjs.com/package/hey-paritosh)
+[![GitHub](https://img.shields.io/badge/Source-GitHub-black?logo=github)](https://github.com/kparitosh07/hey-paritosh)
+
+---
+
+
 ## 🛠️ Tech Stack & Tools
 
 **Languages**
